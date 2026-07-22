@@ -1,0 +1,45 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+}
+
+table th,
+table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.badge {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+}
+
+.btn {
+    transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+#filterCategory {
+    max-width: 300px;
+}
+
+@media (max-width: 768px) {
+    .row > div {
+        margin-bottom: 10px;
+    }
+
+    #filterCategory {
+        max-width: 100%;
+    }
+}
