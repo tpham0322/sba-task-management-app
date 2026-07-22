@@ -1,27 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Basic HTML</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<header>
-		<h1>Welcome</h1>
-		<p>This is a basic HTML page.</p>
-	</header>
-	<main>
-		<section>
-			<h2>About</h2>
-			<p>Replace this content with your own.</p>
-		</section>
-		<section>
-			<h2>Contact</h2>
-			<p>Email: example@example.com</p>
-		</section>
-	</main>
-	<footer>
-		<p>&copy; 2026 Basic HTML</p>
-	</footer>
+
+<div class="container py-5">
+
+    <div class="card shadow-lg">
+
+        <div class="card-header bg-primary text-white">
+            <h2 class="mb-0">
+                <i class="bi bi-list-check"></i>
+                Task Manager
+            </h2>
+        </div>
+
+        <div class="card-body">
+
+            <!-- Add Task Form -->
+
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-3">
+                    <input
+                        type="text"
+                        id="taskName"
+                        class="form-control"
+                        placeholder="Task Name">
+                </div>
+
+                <div class="col-md-2">
+                    <input
+                        type="text"
+                        id="category"
+                        class="form-control"
+                        placeholder="Category">
+                </div>
+
+                <div class="col-md-3">
+                    <input
+                        type="date"
+                        id="deadline"
+                        class="form-control">
+                </div>
+
+                <div class="col-md-2">
+                    <select
+                        id="status"
+                        class="form-select">
+
+                        <option>In Progress</option>
+                        <option>Completed</option>
+
+                    </select>
+                </div>
+
+                <div class="col-md-2 d-grid">
+                    <button
+                        id="addTask"
+                        class="btn btn-success">
+
+                        <i class="bi bi-plus-circle"></i>
+                        Add Task
+
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Filters -->
+
+            <div class="row mb-4">
+
+                <div class="col-md-4">
+
+                    <select
+                        id="filterStatus"
+                        class="form-select">
+
+                        <option value="All">All Statuses</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                        <option value="Overdue">Overdue</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <input
+                        type="text"
+                        id="filterCategory"
+                        class="form-control"
+                        placeholder="Search Category">
+
+                </div>
+
+            </div>
+
+            <!-- Task Table -->
+
+            <div class="table-responsive">
+
+                <table class="table table-hover table-striped align-middle">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th>Task</th>
+                            <th>Category</th>
+                            <th>Deadline</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="taskList">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
 </body>
 </html>
