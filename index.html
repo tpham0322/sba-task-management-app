@@ -26,7 +26,7 @@
 
         <div class="card-header bg-primary text-white">
             <h2 class="mb-0">
-                <i class="bi bi-list-check"></i>
+                <i class="bi bi-list-check" aria-hidden="true"></i>
                 Task Manager
             </h2>
         </div>
@@ -34,7 +34,6 @@
         <div class="card-body">
 
             <!-- Add Task Form -->
-
             <div class="row g-3 mb-4">
 
                 <div class="col-md-3">
@@ -42,7 +41,8 @@
                         type="text"
                         id="taskName"
                         class="form-control"
-                        placeholder="Task Name">
+                        placeholder="Task Name"
+                        aria-label="Task name">
                 </div>
 
                 <div class="col-md-2">
@@ -50,20 +50,23 @@
                         type="text"
                         id="category"
                         class="form-control"
-                        placeholder="Category">
+                        placeholder="Category"
+                        aria-label="Task category">
                 </div>
 
                 <div class="col-md-3">
                     <input
                         type="date"
                         id="deadline"
-                        class="form-control">
+                        class="form-control"
+                        aria-label="Task deadline">
                 </div>
 
                 <div class="col-md-2">
                     <select
                         id="status"
-                        class="form-select">
+                        class="form-select"
+                        aria-label="Task status">
 
                         <option>In Progress</option>
                         <option>Completed</option>
@@ -74,9 +77,10 @@
                 <div class="col-md-2 d-grid">
                     <button
                         id="addTask"
-                        class="btn btn-success">
+                        class="btn btn-success"
+                        aria-label="Add task">
 
-                        <i class="bi bi-plus-circle"></i>
+                        <i class="bi bi-plus-circle" aria-hidden="true"></i>
                         Add Task
 
                     </button>
@@ -85,14 +89,14 @@
             </div>
 
             <!-- Filters -->
-
             <div class="row mb-4">
 
                 <div class="col-md-4">
 
                     <select
                         id="filterStatus"
-                        class="form-select">
+                        class="form-select"
+                        aria-label="Filter tasks by status">
 
                         <option value="All">All Statuses</option>
                         <option value="In Progress">In Progress</option>
@@ -109,14 +113,14 @@
                         type="text"
                         id="filterCategory"
                         class="form-control"
-                        placeholder="Search Category">
+                        placeholder="Search Category"
+                        aria-label="Search tasks by category">
 
                 </div>
 
             </div>
 
             <!-- Task Table -->
-
             <div class="table-responsive">
 
                 <table class="table table-hover table-striped align-middle">
@@ -125,11 +129,11 @@
 
                         <tr>
 
-                            <th>Task</th>
-                            <th>Category</th>
-                            <th>Deadline</th>
-                            <th>Status</th>
-                            <th>Actions</th>
+                            <th scope="col">Task</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Deadline</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">Actions</th>
 
                         </tr>
 
